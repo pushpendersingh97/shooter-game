@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arena Shooter</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div class="hud-row">
+        <div class="stat">
+          <span class="label">YOU</span>
+          <div class="bar-track"><div id="player-hp" class="bar-fill player"></div></div>
+        </div>
+        <div class="stat score">
+          <span id="score">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">ENEMY</span>
+          <div class="bar-track"><div id="enemy-hp" class="bar-fill enemy"></div></div>
+        </div>
+      </div>
+      <div id="message"></div>
+    </div>
+    <div id="crosshair"></div>
+    <div id="start-screen">
+      <h1>ARENA SHOOTER</h1>
+      <p>Defeat the computer opponent in the arena.</p>
+      <div class="controls">
+        <div><kbd>↑</kbd><kbd>↓</kbd> Move</div>
+        <div><kbd>←</kbd><kbd>→</kbd> Turn</div>
+        <div><kbd>Space</kbd> Shoot</div>
+      </div>
+      <button id="start-btn">START GAME</button>
+    </div>
+    <canvas id="game-canvas"></canvas>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
